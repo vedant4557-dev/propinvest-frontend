@@ -14,6 +14,9 @@ const DEFAULT_INPUT: InvestmentInput = {
   expected_annual_appreciation: 6,
   holding_period_years: 10,
   investor_tax_slab: 30,
+  vacancy_rate: 5,
+  stamp_duty_percent: 6,
+  registration_cost_percent: 1,
 };
 
 interface PortfolioFormProps {
